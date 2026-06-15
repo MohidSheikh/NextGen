@@ -1,0 +1,6 @@
+{
+  "name": "NexGen Elevators",
+  "description": "NexGen Elevators delivers premium elevator, escalator, modernization, and maintenance solutions for modern buildings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
